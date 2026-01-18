@@ -1,0 +1,5 @@
+# pack-refs with: peeled fully-peeled sorted 
+c7cd6bf6c4d7a4bbf92e225fc1b26a9be2b65e44 refs/remotes/origin/feature1
+e54b7397a7eb2f221ca3c1f9283379855b6dff24 refs/remotes/origin/main
+45572e36ba899103bee4ae215980205466db9313 refs/remotes/origin/master
+3e18972d9f7e585eaba25aeb49e02836e6aff14c refs/remotes/origin/vakrahul-patch-1
